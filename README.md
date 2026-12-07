@@ -61,3 +61,7 @@ as real personal financial information.
 
 Created as a personal learning project to develop practical skills in
 data analytics and Microsoft Power BI.
+
+##dashboard preview
+![Personal Expense Dashboard]
+(Dashboard.png)
